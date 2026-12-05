@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "generation": 2,
-  "generated_at": "2026-12-05T14:04:35Z",
-  "expires_at": "2026-12-05T18:09:35Z",
+  "generated_at": "2026-12-05T16:07:25Z",
+  "expires_at": "2026-12-05T20:12:25Z",
   "permanent_origin": "https://91dasai.com",
   "domains": [
     {
@@ -12,7 +12,7 @@
       "status": "UP",
       "status_text": "正常",
       "is_abnormal": false,
-      "success_rate": 93.04,
+      "success_rate": 93.08,
       "last_checked": "2026-11-26T20:27:56Z"
     }
   ]
