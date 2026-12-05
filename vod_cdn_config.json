@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:04:35Z",
+  "updated_at": "2026-12-05T16:07:25Z",
   "vod_cdn": {
     "enabled": true,
     "base_url": "https://cdn.c6o9m1b7w8.org",
