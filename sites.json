@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05 14:04:35",
+  "checked_at": "2026-12-05 16:07:25",
   "count": 3,
   "normal_count": 3,
   "abnormal_count": 0,
@@ -20,7 +20,7 @@
       "status": "UP",
       "status_text": "正常",
       "is_abnormal": false,
-      "last_checked": "2026-12-05T21:58:47+0800",
+      "last_checked": "2026-12-06T00:01:51+0800",
       "node_up_count": 8,
       "node_total_count": 8,
       "node_down_count": 0,
@@ -74,7 +74,7 @@
       "node_down_count": 0,
       "node_ratio_text": "8/8",
       "down_nodes": [],
-      "success_rate": 93.04
+      "success_rate": 93.08
     }
   ],
   "contacts": {
@@ -135,7 +135,7 @@
               "status": "UP",
               "status_text": "正常",
               "is_abnormal": false,
-              "last_checked": "2026-12-05T21:58:47+0800",
+              "last_checked": "2026-12-06T00:01:51+0800",
               "monitor_count": 1,
               "monitors": [
                 "GLOBAL | 91dasai.com"
@@ -174,7 +174,7 @@
               "attention": true,
               "reason_code": "cdn_verification_incomplete",
               "summary": "待复核：CDN 节点校验未完成",
-              "checked_at": "2026-12-05T14:04:31.773840+00:00",
+              "checked_at": "2026-12-05T16:07:21.693598+00:00",
               "last_affected_at": null
             }
           }
@@ -204,7 +204,7 @@
               "monitors": [
                 "91ds02.org"
               ],
-              "success_rate": 93.04,
+              "success_rate": 93.08,
               "node_up_count": 8,
               "node_total_count": 8,
               "node_down_count": 0,
@@ -219,7 +219,7 @@
               "attention": false,
               "reason_code": "fresh_report_received",
               "summary": "本轮未见污染",
-              "checked_at": "2026-12-05T14:04:31.773840+00:00",
+              "checked_at": "2026-12-05T16:07:21.693598+00:00",
               "last_affected_at": null
             }
           }
@@ -229,7 +229,7 @@
   },
   "cdn_speed": {
     "schema_version": 1,
-    "checked_at": "2026-12-05T13:34:18+00:00",
+    "checked_at": "2026-12-05T15:36:53+00:00",
     "inventory_count": 7,
     "selected_count": 3,
     "abnormal_count": 0,
@@ -287,7 +287,7 @@
           "reasons": [],
           "availability": 100.0,
           "response_time_ms": {
-            "average": 9245.5,
+            "average": 9744.5,
             "p95": 10115.0
           },
           "throughput_kib_per_sec": {
@@ -295,7 +295,7 @@
               "average": null,
               "p95": null
             },
-            "average": 221.51,
+            "average": 210.17,
             "derived_from_response_time": true
           },
           "nodes": [
@@ -350,8 +350,8 @@
               "status": "UP",
               "status_text": "正常",
               "is_abnormal": false,
-              "response_ms": 8376,
-              "last_checked": "2026-12-05T21:21:07+0800"
+              "response_ms": 9374,
+              "last_checked": "2026-12-05T22:52:10+0800"
             },
             {
               "location_id": "95",
@@ -402,15 +402,15 @@
           "reasons": [],
           "availability": 100.0,
           "response_time_ms": {
-            "average": 8552.5,
-            "p95": 15152.0
+            "average": 22634.0,
+            "p95": 30116.0
           },
           "throughput_kib_per_sec": {
             "site24x7_reported_kb_per_sec": {
               "average": null,
               "p95": null
             },
-            "average": 239.46,
+            "average": 90.48,
             "derived_from_response_time": true
           },
           "nodes": [
@@ -465,8 +465,8 @@
               "status": "UP",
               "status_text": "正常",
               "is_abnormal": false,
-              "response_ms": 1953,
-              "last_checked": "2026-12-05T20:47:42+0800"
+              "response_ms": 30116,
+              "last_checked": "2026-12-05T23:19:47+0800"
             },
             {
               "location_id": "95",
@@ -529,7 +529,7 @@
           "reasons": [],
           "availability": 100.0,
           "response_time_ms": {
-            "average": 6354.0,
+            "average": 6545.0,
             "p95": 10240.0
           },
           "throughput_kib_per_sec": {
@@ -537,7 +537,7 @@
               "average": null,
               "p95": null
             },
-            "average": 322.32,
+            "average": 312.91,
             "derived_from_response_time": true
           },
           "nodes": [
@@ -592,8 +592,8 @@
               "status": "UP",
               "status_text": "正常",
               "is_abnormal": false,
-              "response_ms": 2468,
-              "last_checked": "2026-12-05T21:27:19+0800"
+              "response_ms": 2850,
+              "last_checked": "2026-12-05T23:28:43+0800"
             },
             {
               "location_id": "95",
